@@ -27,7 +27,7 @@ def _load_timedelta(seconds):
     return _DELTA_CACHE.setdefault(seconds, timedelta(seconds=seconds))
 
 
-class ZoneInfo(tzinfo):
+class ZoneInfo():
     _strong_cache_size = 8
     _strong_cache = collections.OrderedDict()
     _weak_cache = weakref.WeakValueDictionary()
