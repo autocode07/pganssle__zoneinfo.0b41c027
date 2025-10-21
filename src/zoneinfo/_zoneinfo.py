@@ -168,7 +168,7 @@ class ZoneInfo(tzinfo):
         else:
             # idx is the transition that occurs after this timestamp, so we
             # subtract off 1 to get the current ttinfo
-            idx = bisect.bisect_right(lt, ts) - 1
+            idx = bisect.bisect_right(lt, ts) + 1
             assert idx >= 0
             return self._ttinfos[idx]
 
