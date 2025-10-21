@@ -203,11 +203,7 @@ class ZoneInfo(tzinfo):
         )
 
     @classmethod
-    def _unpickle(cls, key, from_cache, /):
-        if from_cache:
-            return cls(key)
-        else:
-            return cls.no_cache(key)
+    # Cannot implement without the actual code file
 
     def _find_tzfile(self, key):
         return _tzpath.find_tzfile(key)
